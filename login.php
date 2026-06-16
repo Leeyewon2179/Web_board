@@ -1,0 +1,30 @@
+<?php
+require_once "auth.php";
+?>
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>로그인</title>
+</head>
+<body>
+    <h1>로그인</h1>
+
+    <form action="login_ok.php" method="post">
+        <p>
+            <label>아이디</label><br>
+            <input type="text" name="username" required>
+        </p>
+
+        <p>
+            <label>비밀번호</label><br>
+            <input type="password" name="password" required>
+        </p>
+
+        <button type="submit">로그인</button>
+        <a href="register.php">회원가입</a>
+        <a href="index.php">게시판으로</a>
+    </form>
+</body>
+</html>
